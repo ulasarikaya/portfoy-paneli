@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-18T02:45:37.764633+00:00",
+  "generatedAt": "2026-12-19T02:42:14.529291+00:00",
   "aiInsightsUpdatedAt": "2026-09-01T10:58:29.447907+00:00",
-  "usdTryRate": 51.37329864501953,
+  "usdTryRate": 51.3650016784668,
   "netWorth": {
-    "total": 94296.96728029812,
+    "total": 94788.95044709224,
     "categories": [
       {
         "id": "us-stocks",
         "name": "ABD Hisse Portföyü",
         "subtitle": "ABD Hisse",
-        "value": 14282.557500000003,
-        "weightPct": 15.1
+        "value": 14631.914499999999,
+        "weightPct": 15.4
       },
       {
         "id": "real-estate",
@@ -23,29 +23,29 @@
         "id": "bist",
         "name": "Borsa İstanbul",
         "subtitle": "Bist Hisse",
-        "value": 15820.778915055998,
-        "weightPct": 16.8
+        "value": 16055.77675559061,
+        "weightPct": 16.9
       },
       {
         "id": "crypto-spot",
         "name": "Kripto SPOT",
         "subtitle": "Spot kripto varlıklar",
-        "value": 727.13727,
+        "value": 758.8485000000001,
         "weightPct": 0.8
       },
       {
         "id": "cash",
         "name": "Nakit",
         "subtitle": "USD / USDT / TRY",
-        "value": 39407.577775992366,
-        "weightPct": 41.8
+        "value": 39409.88564226421,
+        "weightPct": 41.6
       },
       {
         "id": "gold",
         "name": "Altın",
         "subtitle": "Değer saklama / hedge",
-        "value": 18558.91581924975,
-        "weightPct": 19.7
+        "value": 18432.52504923742,
+        "weightPct": 19.4
       },
       {
         "id": "btc-futures",
@@ -57,7 +57,7 @@
     ]
   },
   "stockPortfolio": {
-    "total": 70238.05146104837,
+    "total": 70856.42539785482,
     "positionCount": 10,
     "holdings": [
       {
@@ -67,125 +67,125 @@
         "assetClass": "Nakit",
         "shares": null,
         "price": null,
-        "value": 39407.577775992366,
-        "weightPct": 56.1
+        "value": 39409.88564226421,
+        "weightPct": 55.6
       },
       {
         "ticker": "VOO",
         "name": "S&P 500 Endeks fonu",
         "assetClass": "ETF",
         "shares": 11.39,
-        "price": 660.95,
+        "price": 670.7,
         "currency": "USD",
-        "value": 7528.220500000001,
-        "valueTRY": 386749.5200120583,
+        "value": 7639.273000000001,
+        "valueTRY": 392391.27046726615,
         "avgCost": 601.99,
         "costTotalNative": 6856.6661,
-        "returnNative": 671.5544000000009,
-        "returnPct": 9.794182627618419,
-        "inflationAltTRY": 396205.1140738753,
+        "returnNative": 782.6069000000007,
+        "returnPct": 11.413810860645546,
+        "inflationAltTRY": 396683.16539507563,
         "logoUrl": "https://images.financialmodelingprep.com/symbol/VOO.png",
-        "weightPct": 10.7
+        "weightPct": 10.8
       },
       {
         "ticker": "GARAN.IS",
         "name": "Garanti BBVA",
         "assetClass": "BIST",
         "shares": 2599,
-        "price": 136.1,
+        "price": 138.7,
         "currency": "TRY",
-        "value": 6885.364758143524,
-        "valueTRY": 353723.89999999997,
+        "value": 7018.033451191743,
+        "valueTRY": 360481.3,
         "avgCost": 137.51719122739516,
         "costTotalNative": 357407.18,
-        "returnNative": -3683.280000000028,
-        "returnPct": -1.0305556816178174,
-        "inflationAltTRY": 461401.18249172246,
+        "returnNative": 3074.1199999999953,
+        "returnPct": 0.8601170239501021,
+        "inflationAltTRY": 461957.8977815015,
         "logoUrl": null,
-        "weightPct": 9.8
+        "weightPct": 9.9
       },
       {
         "ticker": "ISCTR.IS",
         "name": "İş Bankası",
         "assetClass": "BIST",
         "shares": 19200,
-        "price": 11.01,
+        "price": 11.07,
         "currency": "TRY",
-        "value": 4114.822399485803,
-        "valueTRY": 211392.0,
+        "value": 4137.91478739701,
+        "valueTRY": 212543.99999999997,
         "avgCost": 15.174118749999998,
         "costTotalNative": 291343.07999999996,
-        "returnNative": -79951.07999999996,
-        "returnPct": -27.442244380748626,
-        "inflationAltTRY": 380879.93011968985,
+        "returnNative": -78799.07999999996,
+        "returnPct": -27.046834268382135,
+        "inflationAltTRY": 381339.49045181234,
         "logoUrl": null,
-        "weightPct": 5.9
+        "weightPct": 5.8
       },
       {
         "ticker": "SCHD",
         "name": "US Dividend Equity ETF",
         "assetClass": "ETF",
         "shares": 101,
-        "price": 33.69,
+        "price": 34.19,
         "currency": "USD",
-        "value": 3402.6899999999996,
-        "valueTRY": 174807.4095664215,
+        "value": 3453.1899999999996,
+        "valueTRY": 177373.11014606475,
         "avgCost": 28.58,
         "costTotalNative": 2886.58,
-        "returnNative": 516.1099999999997,
-        "returnPct": 17.87963610916723,
-        "inflationAltTRY": 166797.93670911944,
+        "returnNative": 566.6099999999997,
+        "returnPct": 19.629111266620015,
+        "inflationAltTRY": 166999.1909867268,
         "logoUrl": "https://images.financialmodelingprep.com/symbol/SCHD.png",
-        "weightPct": 4.8
+        "weightPct": 4.9
       },
       {
         "ticker": "JEPQ",
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
         "assetClass": "ETF",
         "shares": 59.43,
-        "price": 52.74,
+        "price": 55.09,
         "currency": "USD",
-        "value": 3134.3382,
-        "valueTRY": 161021.29240309296,
+        "value": 3273.9987,
+        "valueTRY": 168168.94872079813,
         "avgCost": 57.79,
         "costTotalNative": 3434.4597,
-        "returnNative": -300.12149999999974,
-        "returnPct": -8.738536078906378,
-        "inflationAltTRY": 188264.37989499024,
+        "returnNative": -160.46099999999979,
+        "returnPct": -4.672088596643009,
+        "inflationAltTRY": 188491.53505363612,
         "logoUrl": "https://images.financialmodelingprep.com/symbol/JEPQ.png",
-        "weightPct": 4.5
+        "weightPct": 4.6
       },
       {
         "ticker": "FROTO.IS",
         "name": "Ford Otosan",
         "assetClass": "BIST",
         "shares": 2418,
-        "price": 60.4,
+        "price": 61.65,
         "currency": "TRY",
-        "value": 2842.8620285639136,
-        "valueTRY": 146047.19999999998,
+        "value": 2902.16480344228,
+        "valueTRY": 149069.69999999998,
         "avgCost": 93.63,
         "costTotalNative": 226397.34,
-        "returnNative": -80350.14000000001,
-        "returnPct": -35.49076150806366,
-        "inflationAltTRY": 275685.3273699083,
+        "returnNative": -77327.64000000001,
+        "returnPct": -34.15571932073054,
+        "inflationAltTRY": 276017.9624881924,
         "logoUrl": null,
-        "weightPct": 4.0
+        "weightPct": 4.1
       },
       {
         "ticker": "THYAO.IS",
         "name": "THY",
         "assetClass": "BIST",
         "shares": 310,
-        "price": 327.75,
+        "price": 331.0,
         "currency": "TRY",
-        "value": 1977.7297288627585,
-        "valueTRY": 101602.5,
+        "value": 1997.6637135595793,
+        "valueTRY": 102610.0,
         "avgCost": 298.8,
         "costTotalNative": 92628.0,
-        "returnNative": 8974.5,
-        "returnPct": 9.68875502008033,
-        "inflationAltTRY": 122751.84273569813,
+        "returnNative": 9982.0,
+        "returnPct": 10.776439089692103,
+        "inflationAltTRY": 122899.95208238525,
         "logoUrl": null,
         "weightPct": 2.8
       },
@@ -194,62 +194,62 @@
         "name": "Avax",
         "assetClass": "Kripto",
         "shares": 123.39,
-        "price": 5.893,
+        "price": 6.15,
         "currency": "USD",
-        "value": 727.13727,
-        "valueTRY": 37355.440127634196,
+        "value": 758.8485000000001,
+        "valueTRY": 38978.25447620201,
         "avgCost": 10.1,
         "costTotalNative": 1246.239,
-        "returnNative": -519.1017300000001,
-        "returnPct": -41.65346534653466,
-        "inflationAltTRY": 73354.96732237378,
+        "returnNative": -487.3905,
+        "returnPct": -39.10891089108911,
+        "inflationAltTRY": 73443.47561719234,
         "logoUrl": null,
-        "weightPct": 1.0
+        "weightPct": 1.1
       },
       {
         "ticker": "ASTS",
         "name": "AST SpaceMobile",
         "assetClass": "ABD Hisse",
         "shares": 9.44,
-        "price": 23.02,
+        "price": 28.12,
         "currency": "USD",
-        "value": 217.3088,
-        "valueTRY": 11163.86988059082,
+        "value": 265.45279999999997,
+        "valueTRY": 13634.98351755371,
         "avgCost": 74.17,
         "costTotalNative": 700.1648,
-        "returnNative": -482.856,
-        "returnPct": -68.96319266549817,
-        "inflationAltTRY": 40078.082979914485,
+        "returnNative": -434.71200000000005,
+        "returnPct": -62.087097209114205,
+        "inflationAltTRY": 40126.44020661135,
         "logoUrl": "https://images.financialmodelingprep.com/symbol/ASTS.png",
-        "weightPct": 0.3
+        "weightPct": 0.4
       }
     ]
   },
   "assetClasses": [
     {
       "name": "Nakit",
-      "value": 39407.577775992366,
-      "weightPct": 56.1
+      "value": 39409.88564226421,
+      "weightPct": 55.6
     },
     {
       "name": "BIST",
-      "value": 15820.778915055998,
-      "weightPct": 22.5
+      "value": 16055.77675559061,
+      "weightPct": 22.7
     },
     {
       "name": "ETF",
-      "value": 14065.248700000002,
-      "weightPct": 20.0
+      "value": 14366.4617,
+      "weightPct": 20.3
     },
     {
       "name": "Kripto",
-      "value": 727.13727,
-      "weightPct": 1.0
+      "value": 758.8485000000001,
+      "weightPct": 1.1
     },
     {
       "name": "ABD Hisse",
-      "value": 217.3088,
-      "weightPct": 0.3
+      "value": 265.45279999999997,
+      "weightPct": 0.4
     }
   ],
   "momentum": {
@@ -258,22 +258,22 @@
         "ticker": "GSPC",
         "name": "S&P 500",
         "group": "index",
-        "d50": -3.379334591157912,
-        "d200": -2.446249336977313,
-        "w50": -1.2101069948038168,
-        "w100": 6.469431464870534,
-        "w200": 22.900652464313897,
+        "d50": -1.8509489403858437,
+        "d200": -1.058138635325645,
+        "w50": 0.19874258797456523,
+        "w100": 8.002115388032284,
+        "w200": 24.678039538641272,
         "status": "—"
       },
       {
         "ticker": "NDX",
         "name": "Nasdaq 100",
         "group": "index",
-        "d50": -1.8660305947254319,
-        "d200": -2.9035188141658286,
-        "w50": -0.9014856729998466,
-        "w100": 9.01519809213025,
-        "w200": 29.64489293013033,
+        "d50": -0.15316587563515283,
+        "d200": -1.4628517909932026,
+        "w50": 0.5882954060191681,
+        "w100": 10.669197433544753,
+        "w200": 31.62081238428829,
         "status": "—"
       }
     ],
@@ -282,99 +282,99 @@
         "ticker": "VOO",
         "name": "S&P 500 Endeks fonu",
         "group": "portfolio",
-        "d50": -3.219730353616579,
-        "d200": -2.2851175516711897,
-        "w50": -1.0371949680391457,
-        "w100": 6.646535807071463,
-        "w200": 23.102650650699786,
+        "d50": -1.6752282426075182,
+        "d200": -0.8758364277191566,
+        "w50": 0.39334240754931304,
+        "w100": 8.202709113876882,
+        "w200": 24.90725738307229,
         "status": "—"
       },
       {
         "ticker": "SCHD",
         "name": "US Dividend Equity ETF",
         "group": "portfolio",
-        "d50": -3.4105930603110513,
-        "d200": 1.8381611718018886,
-        "w50": 3.16759983159709,
-        "w100": 12.773645104640451,
-        "w200": 21.274584585292367,
+        "d50": -2.035510074489144,
+        "d200": 3.3038145944853214,
+        "w50": 4.666679112328298,
+        "w100": 14.428189498314193,
+        "w200": 23.06337007867527,
         "status": "—"
       },
       {
         "ticker": "JEPQ",
         "name": "JPMorgan Nasdaq Equity Premium Income ETF",
         "group": "portfolio",
-        "d50": -6.22532678957416,
-        "d200": -9.717285959496568,
-        "w50": -9.417860218706586,
-        "w100": -6.966649716000639,
-        "w200": -2.0009957774406506,
+        "d50": -1.6070784867558752,
+        "d200": -5.647693546796484,
+        "w50": -5.399557551348222,
+        "w100": -2.830680325539814,
+        "w200": 2.360430936480551,
         "status": "—"
       },
       {
         "ticker": "ASTS",
         "name": "AST SpaceMobile",
         "group": "portfolio",
-        "d50": -33.42780170737859,
-        "d200": -65.33319104589195,
-        "w50": -67.30132161191032,
-        "w100": -60.28925623846948,
-        "w200": -32.3586242549353,
+        "d50": -15.578369634165012,
+        "d200": -57.18650343884452,
+        "w50": -60.08153937305421,
+        "w100": -51.50954832688603,
+        "w200": -17.39912759086447,
         "status": "—"
       },
       {
         "ticker": "AVAX-USD",
         "name": "Avax",
         "group": "portfolio",
-        "d50": -15.208941586930514,
-        "d200": -22.14668902302507,
-        "w50": -30.35056445468307,
-        "w100": -60.47187534028332,
-        "w200": -71.53644706496637,
+        "d50": -10.97204146655233,
+        "d200": -18.60332532123007,
+        "w50": -27.357209176610052,
+        "w100": -58.75512206176392,
+        "w200": -70.29696496787156,
         "status": "—"
       },
       {
         "ticker": "GARAN.IS",
         "name": "Garanti BBVA",
         "group": "portfolio",
-        "d50": -1.331048355794251,
-        "d200": 1.644919396118505,
-        "w50": -0.37040401542842716,
-        "w100": 2.3777868705902927,
-        "w200": 31.93053914800048,
-        "status": "—"
+        "d50": 0.42573846315099306,
+        "d200": 3.669540690490858,
+        "w50": 1.5165241439953236,
+        "w100": 4.3249318304991125,
+        "w200": 34.443710532685486,
+        "status": "Güçlü"
       },
       {
         "ticker": "FROTO.IS",
         "name": "Ford Otosan",
         "group": "portfolio",
-        "d50": -12.228436349809046,
-        "d200": -28.263049352692704,
-        "w50": -31.72363722242778,
-        "w100": -34.42907553054515,
-        "w200": -33.284436418183994,
+        "d50": -10.093185937197724,
+        "d200": -26.54177180910332,
+        "w50": -30.334258177504125,
+        "w100": -33.08295828402868,
+        "w200": -31.909374339638063,
         "status": "—"
       },
       {
         "ticker": "THYAO.IS",
         "name": "THY",
         "group": "portfolio",
-        "d50": 9.646921879511572,
-        "d200": 7.658095631406048,
-        "w50": 7.0854462025457865,
-        "w100": 8.408210258371597,
-        "w200": 18.702368488145062,
+        "d50": 10.403623662860362,
+        "d200": 8.683695973477178,
+        "w50": 8.099634572934189,
+        "w100": 9.458757869094004,
+        "w200": 19.864780902536715,
         "status": "Güçlü"
       },
       {
         "ticker": "ISCTR.IS",
         "name": "İş Bankası",
         "group": "portfolio",
-        "d50": -11.262631864955086,
-        "d200": -17.60277042641882,
-        "w50": -19.6995095825635,
-        "w100": -18.282217626433894,
-        "w200": -7.51194325472937,
+        "d50": -10.504958283791721,
+        "d200": -16.97230400509516,
+        "w50": -19.26426404486824,
+        "w100": -17.838112747508184,
+        "w200": -7.008706822873667,
         "status": "—"
       }
     ]
@@ -383,10 +383,10 @@
     {
       "ticker": "GARAN.IS",
       "name": "Garanti BBVA",
-      "currentPrice": 136.1,
-      "marketCap": 582540001280,
+      "currentPrice": 138.7,
+      "marketCap": 587160027136,
       "oneLiner": "Turkiye Garanti Bankasi A.S. provides various banking products and services in Turkey. It offers current, savings, time deposit, e-savings,…",
-      "peTTM": 4.791019,
+      "peTTM": 4.8090816,
       "netMargin": 0.30782,
       "revenueGrowthYoY": 0.217,
       "netDebt": -183703044096,
@@ -396,7 +396,7 @@
         "base": 185.23,
         "bull": 205.73,
         "expected": 184.05,
-        "upsidePct": 35.2
+        "upsidePct": 32.7
       },
       "targetPriceSource": "ai",
       "guidance": [
@@ -408,8 +408,8 @@
     {
       "ticker": "THYAO.IS",
       "name": "THY",
-      "currentPrice": 327.75,
-      "marketCap": 454225788928,
+      "currentPrice": 331.0,
+      "marketCap": 463488712704,
       "oneLiner": "Türk Hava Yollari Anonim Ortakligi provides air transport and aircraft technical maintenance services in Turkey and internationally. The…",
       "netMargin": 0.0938,
       "revenueGrowthYoY": 0.193,
@@ -422,7 +422,7 @@
         "base": 442,
         "bull": 650,
         "expected": 463.5,
-        "upsidePct": 41.4
+        "upsidePct": 40.0
       },
       "targetPriceSource": "ai",
       "guidance": [
@@ -434,10 +434,10 @@
     {
       "ticker": "ISCTR.IS",
       "name": "İş Bankası",
-      "currentPrice": 11.01,
-      "marketCap": 276749975552,
+      "currentPrice": 11.07,
+      "marketCap": 277249982464,
       "oneLiner": "Türkiye Is Bankasi A.S., together with its subsidiaries, provides various banking products and services to individuals and businesses in…",
-      "peTTM": 4.307393,
+      "peTTM": 4.315175,
       "netMargin": 0.14471,
       "revenueGrowthYoY": 0.258,
       "netDebt": 565904998400,
@@ -447,7 +447,7 @@
         "base": 19.88,
         "bull": 24.46,
         "expected": 19.43,
-        "upsidePct": 76.5
+        "upsidePct": 75.5
       },
       "targetPriceSource": "ai",
       "guidance": [
@@ -459,10 +459,10 @@
     {
       "ticker": "FROTO.IS",
       "name": "Ford Otosan",
-      "currentPrice": 60.4,
-      "marketCap": 216336023552,
+      "currentPrice": 61.65,
+      "marketCap": 221599678464,
       "oneLiner": "Ford Otomotiv Sanayi A.S., together with its subsidiaries, engages in the manufacturing, assembly, production, import, and sale of motor…",
-      "peTTM": 7.005682,
+      "peTTM": 7.1761365,
       "netMargin": 0.031889997,
       "revenueGrowthYoY": -0.05,
       "debtToEquity": 1.09362,
@@ -474,7 +474,7 @@
         "base": 145.45,
         "bull": 227.0,
         "expected": 159.47,
-        "upsidePct": 164.0
+        "upsidePct": 158.7
       },
       "targetPriceSource": "ai",
       "guidance": [
@@ -486,8 +486,8 @@
     {
       "ticker": "ASTS",
       "name": "AST SpaceMobile",
-      "currentPrice": 23.02,
-      "marketCap": 10402898944,
+      "currentPrice": 28.12,
+      "marketCap": 11268471808,
       "oneLiner": "AST SpaceMobile, Inc. establishes and operates a satellite-based cellular broadband network designed to connect directly with standard…",
       "logoUrl": "https://images.financialmodelingprep.com/symbol/ASTS.png",
       "revenueGrowthYoY": 1.871,
